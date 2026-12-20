@@ -35,13 +35,13 @@ class Solution:
 
 
 # --- Solved example --------------------------------------------------------
-# Input: nums1 = [1, 2, 2, 1], nums2 = [2, 2]
-# seen after nums1: {1, 2}
+# Input: nums1 = [1, 2, 2, 1], nums2 = [2,2]
+# seen after nums1: {1,2}
 #
 # num=2: in seen -> result=[2], delete 2 -> seen={1}
 # num=2: not in seen anymore -> skip
 #
-# Output: [2]
+# Output: [ 2 ]
 
 if __name__ == "__main__":
     s = Solution()
