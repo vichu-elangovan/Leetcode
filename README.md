@@ -2,7 +2,7 @@
 
 > Me vs. the problem set. One solution at a time. 🥊
 
-Hey! 👋 This is my LeetCode logbook: every problem I've cracked, written in **Python** (plus some **SQL**), with the *why* explained, not just the code.
+Hey! 👋 This is my LeetCode logbook: every problem I've cracked, written in **Python** (plus some **Sql**), with the *why* explained, not just the code.
 
 I'm doing this to get really good at DSA and crack placements. Every solution file has the approach, complexity, and a traced example, so future-me never has to re-learn it from scratch.
 
